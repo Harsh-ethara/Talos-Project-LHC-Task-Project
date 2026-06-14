@@ -1,0 +1,16 @@
+Classification
+
+HEART Taxonomy
+Time, Advice, Relationships, Exploration
+
+Task Type
+research_and_analysis
+
+Difficulty
+Multi App Complex
+
+Trajectory Modifier
+LHC
+
+Safety Critical
+N/A
